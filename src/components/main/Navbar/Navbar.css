@@ -1,0 +1,149 @@
+    .Navbar {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 100px;
+        background-color: white;
+        backdrop-filter: blur(5px);
+        background-color: transparent;
+        background: rgba(255, 255, 255, 0.9);
+        z-index: 1000;
+        position: relative;
+        position: fixed;
+
+
+        .fa-bars {
+            display: none;
+        }
+
+        .nav-right {
+            ul {
+                display: flex;
+                gap: 25px;
+                align-items: center;
+
+                li:hover {
+                    color: #FF5300;
+                    cursor: pointer;
+                }
+
+                li:focus {
+                    color: #FF5300;
+                    font-weight: bold;
+                }
+
+                li a {
+                    font-weight: bold;
+                    color: gray;
+                }
+
+                li a:hover {
+                    color: #FF5300;
+                    cursor: pointer;
+                }
+
+                li {
+                    color: gray;
+                    font-weight: bold;
+                }
+
+                li a.active {
+                    color: #FF5300;
+                    font-weight: bold;
+                }
+
+                li:first-child {
+                    color: #FF5300;
+                    font-weight: bold;
+                }
+
+                li:hover::after {
+                    width: 100%;
+                }
+
+                button {
+                    padding: 10px 25px;
+                    border-radius: 7px;
+                    background-color: #FF5300;
+                    color: white;
+                    border: none;
+                    cursor: pointer;
+
+                    a {
+                        color: white;
+                        font-weight: bold;
+                        text-decoration: none;
+                    }
+                }
+
+                button:hover {
+                    transform: scale(1.1);
+                    transition: all 0.2s linear;
+                }
+            }
+        }
+
+        .nav-left {
+            h1 {
+                font-family: "Work Sans", sans-serif;
+                font-weight: bold;
+                font-size: 30px;
+
+                span {
+                    color: #FF5300;
+                    font-family: "Work Sans", sans-serif;
+                }
+            }
+        }
+
+        .nav-right {
+            ul {
+                display: flex;
+                gap: 25px;
+            }
+        }
+    }
+
+    @media screen and (max-width: 769px) {
+
+        .Navbar {
+            width: 100%;
+            padding: 10px 25px;
+            position: fixed;
+            position: relative;
+            overflow: hidden;
+
+
+            .fa-bars {
+                display: flex;
+                font-size: 20px;
+                position: relative;
+                z-index: 2000;
+            }
+
+            .nav-right {
+                display: none;
+            }
+
+            .nav-left {
+                h1 {
+                    font-family: "Work Sans", sans-serif;
+                    font-weight: bold;
+                    font-size: 30px;
+
+                    span {
+                        color: #FF5300;
+                        font-family: "Work Sans", sans-serif;
+                    }
+                }
+            }
+
+            .nav-right {
+                ul {
+                    display: flex;
+                    gap: 25px;
+                }
+            }
+        }
+    }

@@ -1,0 +1,25 @@
+.Header-3 {
+    width: 100%;
+    padding: 30px 50px;
+    background-color: #FFF7F4;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+@media screen and (max-width: 769px) {
+    .Header-3 {
+        width: 100%;
+        padding: 30px 25px;
+        background-color: #FFF7F4;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin: 0 auto;
+    }
+}
